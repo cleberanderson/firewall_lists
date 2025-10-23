@@ -1,939 +1,939 @@
-0.0.0.0 bb.com.br
-0.0.0.0 LPZSRVAPP1.bb.com.br
-0.0.0.0 Lyncdiscover.bb.com.br
-0.0.0.0 MIASACCX01P.worldnet.intrabb.bb.com.br
-0.0.0.0 ORLSACCX01P.worldnet.intrabb.bb.com.br
-0.0.0.0 ORLSACM01P.worldnet.intrabb.bb.com.br
-0.0.0.0 ORLSAEXPC01P.worldnet.intrabb.bb.com.br
-0.0.0.0 ORLSAEXPE01P.us.bb.com.br
-0.0.0.0 ORLSAEXPE01P.worldnet.intrabb.bb.com.br
-0.0.0.0 SRWWPL01012.worldnet.intrabb.bb.com.br
-0.0.0.0 SVWORL01CRS01.bb.com.br
-0.0.0.0 SVWWPL01HTC0002.worldnet.intrabb.bb.com.br
-0.0.0.0 SVWWPL01HTC0003.worldnet.intrabb.bb.com.br
-0.0.0.0 Sfbaccess01.bb.com.br
-0.0.0.0 Sfbdialin.bb.com.br
-0.0.0.0 Sfblsweb01.bb.com.br
-0.0.0.0 Sfbmeet.bb.com.br
-0.0.0.0 Sfbwacweb01.bb.com.br
-0.0.0.0 Sfbwebcon01.bb.com.br
-0.0.0.0 Sip.bb.com.br
-0.0.0.0 WPLSAVM01P.worldnet.intrabb.bb.com.br
-0.0.0.0 WPLSAWLC01P.worldnet.intrabb.bb.com.br
-0.0.0.0 aapj.bb.com.br
-0.0.0.0 aapjd.bb.com.br
-0.0.0.0 aapjd2.bb.com.br
-0.0.0.0 abaco.bb.com.br
-0.0.0.0 accounts.bb.com.br
-0.0.0.0 accounts.hm.bb.com.br
-0.0.0.0 accountsweb.bb.com.br
-0.0.0.0 acesso.bb.com.br
-0.0.0.0 acesso.hm.bb.com.br
-0.0.0.0 acl-cipr2c3-hm.bb.com.br
-0.0.0.0 acl-cipr2c3.bb.com.br
-0.0.0.0 adapter-tw.nia.hm.bb.com.br
-0.0.0.0 adapter-tw.nia.servicos.bb.com.br
-0.0.0.0 adapter-wa.nia.bb.com.br
-0.0.0.0 adapter-wa.nia.hm.bb.com.br
-0.0.0.0 adeyabb.bb.com.br
-0.0.0.0 adfs.bb.com.br
-0.0.0.0 adm.merge.bb.com.br
-0.0.0.0 adm.painel.bb.com.br
-0.0.0.0 adm.painel.hm.bb.com.br
-0.0.0.0 admin.deveurope.bb.com.br
-0.0.0.0 admin.extensao.bb.com.br
-0.0.0.0 admin.namesmavibe.bb.com.br
-0.0.0.0 admin.sharepoint.bb.com.br
-0.0.0.0 agn-ar.nxr.bb.com.br
-0.0.0.0 agn-ar.nxr.hm.bb.com.br
-0.0.0.0 agn.bb.com.br
-0.0.0.0 agrobot-api.bb.com.br
-0.0.0.0 agrobot-api.hm.bb.com.br
-0.0.0.0 agrobot-api.otr.apps.bb.com.br
-0.0.0.0 agrobot-backend.otr.apps.bb.com.br
-0.0.0.0 agrobot-calculadora-fotovoltaica-cse.servicos.bb.com.br
-0.0.0.0 agrobot-media.agrobot-api.otr.apps.bb.com.br
-0.0.0.0 agrobot-media.agrobot.otr.apps.bb.com.br
-0.0.0.0 agrobot-media.bb.com.br
-0.0.0.0 agrobot-media.hm.bb.com.br
-0.0.0.0 agrobot.otr.apps.bb.com.br
-0.0.0.0 agrobot.policy.cse.bb.com.br
-0.0.0.0 agrobotbackend.otr.apps.bb.com.br
-0.0.0.0 alscoban.bb.com.br
-0.0.0.0 ama.bb.com.br
-0.0.0.0 ama.desenv.bb.com.br
-0.0.0.0 ambbiencia.bb.com.br
-0.0.0.0 ana.fazap.io.bb.com.br
-0.0.0.0 analise-comentarios.cse.bb.com.br
-0.0.0.0 antispam.bb.com.br
-0.0.0.0 api-agro.bb.com.br
-0.0.0.0 api-cedula-produto-rural.bb.com.br
-0.0.0.0 api-cooperativas.bb.com.br
-0.0.0.0 api-covid.bb.com.br
-0.0.0.0 api-dadosabertos-ws.bb.com.br
-0.0.0.0 api-developers.bb.com.br
-0.0.0.0 api-extratos.bb.com.br
-0.0.0.0 api-fornecedor.bb.com.br
-0.0.0.0 api-ip.bb.com.br
-0.0.0.0 api-ip.desenv.bb.com.br
-0.0.0.0 api-omni-ccaas.bb.com.br
-0.0.0.0 api-pix.bb.com.br
-0.0.0.0 api-pix.hm.bb.com.br
-0.0.0.0 api-simulador-credito-imobiliario.bb.com.br
-0.0.0.0 api-spoofing-controller-senhazero-external.nia.desenv.bb.com.br
-0.0.0.0 api-voucher.rcp.bb.com.br
-0.0.0.0 api.adm.painel.bb.com.br
-0.0.0.0 api.adm.painel.hm.bb.com.br
-0.0.0.0 api.ana.painel.bb.com.br
-0.0.0.0 api.ana.painel.hm.bb.com.br
-0.0.0.0 api.bb.com.br
-0.0.0.0 api.bff.coban.cdc.hm.bb.com.br
-0.0.0.0 api.cmu.servicos.bb.com.br
-0.0.0.0 api.desenv.bb.com.br
-0.0.0.0 api.encontre.o.bb.web.bb.com.br
-0.0.0.0 api.exno.painel.bb.com.br
-0.0.0.0 api.exno.painel.hm.bb.com.br
-0.0.0.0 api.experimentos.bb.com.br
-0.0.0.0 api.extensao.bb.com.br
-0.0.0.0 api.externo.bb.com.br
-0.0.0.0 api.externo.desenv.bb.com.br
-0.0.0.0 api.externo.hm.bb.com.br
-0.0.0.0 api.extranet.bb.com.br
-0.0.0.0 api.extranet.desenv.bb.com.br
-0.0.0.0 api.extranet.hm.bb.com.br
-0.0.0.0 api.gmtedi.bb.com.br
-0.0.0.0 api.hm.bb.com.br
-0.0.0.0 api.ingress.k8s-homologacao.hm.bb.com.br
-0.0.0.0 api.integracao-educa.bb.com.br
-0.0.0.0 api.ite.painel.bb.com.br
-0.0.0.0 api.ite.painel.hm.bb.com.br
-0.0.0.0 api.merge.bb.com.br
-0.0.0.0 api.mobile.bb.com.br
-0.0.0.0 api.mobile.desenv.bb.com.br
-0.0.0.0 api.mobile.hm.bb.com.br
-0.0.0.0 api.namesmavibe.bb.com.br
-0.0.0.0 api.openbanking.bb.com.br
-0.0.0.0 api.openbanking.desenv.bb.com.br
-0.0.0.0 api.openbanking.hm.bb.com.br
-0.0.0.0 api.opendata.desenv.bb.com.br
-0.0.0.0 api.opendata.hm.bb.com.br
-0.0.0.0 api.opf.painel.bb.com.br
-0.0.0.0 api.opf.painel.hm.bb.com.br
-0.0.0.0 api.painel.bb.com.br
-0.0.0.0 api.painel.hm.bb.com.br
-0.0.0.0 api.pux.bb.com.br
-0.0.0.0 api.sandbox.bb.com.br
-0.0.0.0 api.teamsbot.desenv.bb.com.br
-0.0.0.0 api.teamsbot.hm.bb.com.br
-0.0.0.0 api.vantagens.rcp.bb.com.br
-0.0.0.0 api.webhook.hm.bb.com.br
-0.0.0.0 api2.bb.com.br
-0.0.0.0 apigw.api.bb.com.br
-0.0.0.0 apis.deveurope.bb.com.br
-0.0.0.0 apmanalytics.bb.com.br
-0.0.0.0 apoio.developers.bb.com.br
-0.0.0.0 app-cartao-bundle.vip.servicos.bb.com.br
-0.0.0.0 app.developers.bb.com.br
-0.0.0.0 app.merge.bb.com.br
-0.0.0.0 app.painel.bb.com.br
-0.0.0.0 app.painel.hm.bb.com.br
-0.0.0.0 appdipes.bb.com.br
-0.0.0.0 applepay.bb.com.br
-0.0.0.0 apps.bb.com.br
-0.0.0.0 apps.dev.io.bb.com.br
-0.0.0.0 apps.io.bb.com.br
-0.0.0.0 apps.openshift-nuvem.servicos.bb.com.br
-0.0.0.0 arq3.dev.io.bb.com.br
-0.0.0.0 arq3.io.bb.com.br
-0.0.0.0 arrecadacao-ws.bb.com.br
-0.0.0.0 as2.gmtedi.bb.com.br
-0.0.0.0 as2.gmtedi.hm.bb.com.br
-0.0.0.0 aso-digital.arh.bb.com.br
-0.0.0.0 assistentevirtual.bb.com.br
-0.0.0.0 assistentevirtual2.bb.com.br
-0.0.0.0 aut.merge.bb.com.br
-0.0.0.0 autenticacao.bb.com.br
-0.0.0.0 autenticacao.hm.bb.com.br
-0.0.0.0 auth.merge.bb.com.br
-0.0.0.0 auth.painel.bb.com.br
-0.0.0.0 auth.painel.hm.bb.com.br
-0.0.0.0 authn.bb.com.br
-0.0.0.0 authn.gcs.intranet.bb.com.br
-0.0.0.0 authn.hm.bb.com.br
-0.0.0.0 autoatendimento.bb.com.br
-0.0.0.0 autoatendimento2.bb.com.br
-0.0.0.0 autoatendimento3.bb.com.br
-0.0.0.0 autodiscover.bb.com.br
-0.0.0.0 b-cadastros.bb.com.br
-0.0.0.0 b2b.gmtedi.bb.com.br
-0.0.0.0 b2b.gmtedi.extranet.bb.com.br
-0.0.0.0 b2b.gmtedi.hm.bb.com.br
-0.0.0.0 banco-ny-fw-external01.worldnet.intrabb.bb.com.br
-0.0.0.0 bbaguabrasil.bb.com.br
-0.0.0.0 bbapj.bb.com.br
-0.0.0.0 bbcartilhamcmv.bb.com.br
-0.0.0.0 bbcustody-qa.bb.com.br
-0.0.0.0 bbcustody.bb.com.br
-0.0.0.0 bbcustodyi-qa.bb.com.br
-0.0.0.0 bbcustodyi.bb.com.br
-0.0.0.0 bbeconomiaemfoco.bb.com.br
-0.0.0.0 bbfunci.bb.com.br
-0.0.0.0 bbjovem.bb.com.br
-0.0.0.0 bblam.bb.com.br
-0.0.0.0 bbremoto.bb.com.br
-0.0.0.0 bbremotoag.bb.com.br
-0.0.0.0 bbrtabackend.otr.apps.bb.com.br
-0.0.0.0 bbtm.bb.com.br
-0.0.0.0 bbtransportes.bb.com.br
-0.0.0.0 bbusa.bb.com.br
-0.0.0.0 bbwealthmanagement.bb.com.br
-0.0.0.0 bff.coban.cdc.hm.bb.com.br
-0.0.0.0 bifrost.cmu.servicos.bb.com.br
-0.0.0.0 blog.api.bb.com.br
-0.0.0.0 blog.api.search.bb.com.br
-0.0.0.0 blog.bb.com.br
-0.0.0.0 bot-cloud-piloto.bb.com.br
-0.0.0.0 bot-cloud.bb.com.br
-0.0.0.0 bot-cloud.desenv.bb.com.br
-0.0.0.0 bot-cloud.hm.bb.com.br
-0.0.0.0 bot-piloto.bb.com.br
-0.0.0.0 bot.bb.com.br
-0.0.0.0 bot.desenv.bb.com.br
-0.0.0.0 bot.hm.bb.com.br
-0.0.0.0 bpdipes.intranet.bb.com.br
-0.0.0.0 bpl.bb.com.br
-0.0.0.0 bpr-venda.bb.com.br
-0.0.0.0 bruno.fazap.io.bb.com.br
-0.0.0.0 bundle-simulacao-credito-cop.nuvem.bb.com.br
-0.0.0.0 cachessl.intranet.bb.com.br
-0.0.0.0 cacs.bb.com.br
-0.0.0.0 cacs83.bb.com.br
-0.0.0.0 cadastro.bbcloud.io.bb.com.br
-0.0.0.0 cadastro.desenv.bbcloud.io.bb.com.br
-0.0.0.0 cadastro.desenv.io.bb.com.br
-0.0.0.0 cadastro.dev.io.bb.com.br
-0.0.0.0 cadastro.io.bb.com.br
-0.0.0.0 cadastros.bb.com.br
-0.0.0.0 calculadora-fotovoltaica.nuvem.bb.com.br
-0.0.0.0 callbackforegon-ws.bb.com.br
-0.0.0.0 cartaodecredito.bb.com.br
-0.0.0.0 carteiradigital-piloto.bb.com.br
-0.0.0.0 carteiradigital.bb.com.br
-0.0.0.0 carteiradigital.desenv.bb.com.br
-0.0.0.0 carteiradigital.hm.bb.com.br
-0.0.0.0 carteiradigital2.bb.com.br
-0.0.0.0 cashbbe.bb.com.br
-0.0.0.0 cassiemdebate.bb.com.br
-0.0.0.0 cca.bb.com.br
-0.0.0.0 ccahom.bb.com.br
-0.0.0.0 cd.gmtedi.bb.com.br
-0.0.0.0 cd.gmtedi.extranet.bb.com.br
-0.0.0.0 cd.gmtedi.extranet.hm.bb.com.br
-0.0.0.0 cd.gmtedi.hm.bb.com.br
-0.0.0.0 cda.bb.com.br
-0.0.0.0 cdcernbr.bb.com.br
-0.0.0.0 cdcernhm.bb.com.br
-0.0.0.0 cdh.bb.com.br
-0.0.0.0 cdicpb16.bb.com.br
-0.0.0.0 cdicpb34.bb.com.br
-0.0.0.0 cdicpb36.bb.com.br
-0.0.0.0 cdicpb41.bb.com.br
-0.0.0.0 cdn.bb.com.br
-0.0.0.0 cdsecth1.bb.com.br
-0.0.0.0 cdsectp1.bb.com.br
-0.0.0.0 cerc-registradora.hm.bb.com.br
-0.0.0.0 cerc-webhook-desenv-ws.bb.com.br
-0.0.0.0 cerc-webhook-hm-ws.bb.com.br
-0.0.0.0 cficpb22.bb.com.br
-0.0.0.0 cficpb82.bb.com.br
-0.0.0.0 cficpbc1.bb.com.br
-0.0.0.0 cfs.bb.com.br
-0.0.0.0 cfsconsulate.bb.com.br
-0.0.0.0 cftsech1.bb.com.br
-0.0.0.0 checkout-notificacao-ws.bb.com.br
-0.0.0.0 checkout-pagamentos-webhook.bb.com.br
-0.0.0.0 cldomino0301.bb.com.br
-0.0.0.0 cldomino0302.bb.com.br
-0.0.0.0 cldomino0303.bb.com.br
-0.0.0.0 cldomino0401.bb.com.br
-0.0.0.0 cldomino0402.bb.com.br
-0.0.0.0 cldomino0403.bb.com.br
-0.0.0.0 cldomino0501.bb.com.br
-0.0.0.0 cldomino0502.bb.com.br
-0.0.0.0 cldomino0503.bb.com.br
-0.0.0.0 cldomino0601.bb.com.br
-0.0.0.0 cldomino0602.bb.com.br
-0.0.0.0 cldomino0603.bb.com.br
-0.0.0.0 cldomino0701.bb.com.br
-0.0.0.0 cldomino0702.bb.com.br
-0.0.0.0 cldomino0703.bb.com.br
-0.0.0.0 cldomino0801.bb.com.br
-0.0.0.0 cldomino0802.bb.com.br
-0.0.0.0 cldomino0803.bb.com.br
-0.0.0.0 cldomino0901.bb.com.br
-0.0.0.0 cldomino0902.bb.com.br
-0.0.0.0 cldomino0903.bb.com.br
-0.0.0.0 cldomino1001.bb.com.br
-0.0.0.0 cldomino1002.bb.com.br
-0.0.0.0 cldomino1003.bb.com.br
-0.0.0.0 cnd-auto-ws.bb.com.br
-0.0.0.0 coban-api.bb.com.br
-0.0.0.0 coban-api.desenv.bb.com.br
-0.0.0.0 coban-api2.desenv.bb.com.br
-0.0.0.0 cobancert.bb.com.br
-0.0.0.0 cobancert2.bb.com.br
-0.0.0.0 cobanpiloto-api.bb.com.br
-0.0.0.0 cobanpiloto.bb.com.br
-0.0.0.0 cobranca.bb.com.br
-0.0.0.0 colab.bb.com.br
-0.0.0.0 coligadas-seg.bb.com.br
-0.0.0.0 comunica-backend.miv.bb.com.br
-0.0.0.0 comunica.miv.bb.com.br
-0.0.0.0 comunidade.bb.com.br
-0.0.0.0 confirmacao.png.bb.com.br
-0.0.0.0 confirmacao.png.hm.bb.com.br
-0.0.0.0 connection-broker-api.ndp.bb.com.br
-0.0.0.0 connection-broker-api.ndp.hm.bb.com.br
-0.0.0.0 connections.bb.com.br
-0.0.0.0 console.medley.nuvem.bb.com.br
-0.0.0.0 console.nuvem.bb.com.br
-0.0.0.0 consulta-comentarios.cse.servicos.bb.com.br
-0.0.0.0 consultaparceiro.cnv.servicos.bb.com.br
-0.0.0.0 conta.dev.io.bb.com.br
-0.0.0.0 conta.io.bb.com.br
-0.0.0.0 containers.dipes.intranet.bb.com.br
-0.0.0.0 conteudodigital.bb.com.br
-0.0.0.0 convenios.bb.com.br
-0.0.0.0 conversao.rcp.bb.com.br
-0.0.0.0 conversao.rcp.hm.bb.com.br
-0.0.0.0 correio.bb.com.br
-0.0.0.0 correio101.bb.com.br
-0.0.0.0 correio2.bb.com.br
-0.0.0.0 correio201.bb.com.br
-0.0.0.0 correio301.bb.com.br
-0.0.0.0 correio302.bb.com.br
-0.0.0.0 correio303.bb.com.br
-0.0.0.0 correio401.bb.com.br
-0.0.0.0 correio402.bb.com.br
-0.0.0.0 correio403.bb.com.br
-0.0.0.0 correio501.bb.com.br
-0.0.0.0 correio502.bb.com.br
-0.0.0.0 correio503.bb.com.br
-0.0.0.0 correio601.bb.com.br
-0.0.0.0 correio602.bb.com.br
-0.0.0.0 correio603.bb.com.br
-0.0.0.0 correio701.bb.com.br
-0.0.0.0 correio702.bb.com.br
-0.0.0.0 correio703.bb.com.br
-0.0.0.0 correiomobile.bb.com.br
-0.0.0.0 correiomobilee.bb.com.br
-0.0.0.0 correioweb.bb.com.br
-0.0.0.0 correspondente.bb.com.br
-0.0.0.0 correspondente2.bb.com.br
-0.0.0.0 courier-ws.bb.com.br
-0.0.0.0 covid.bb.com.br
-0.0.0.0 cpag.dev.io.bb.com.br
-0.0.0.0 cpag.io.bb.com.br
-0.0.0.0 cpfweb.bb.com.br
-0.0.0.0 credito.dev.io.bb.com.br
-0.0.0.0 credito.io.bb.com.br
-0.0.0.0 creditoresponsavel.bb.com.br
-0.0.0.0 crmusa.worldnet.intrabb.bb.com.br
-0.0.0.0 cupom.vantagens.bb.com.br
-0.0.0.0 cva.bb.com.br
-0.0.0.0 cx.bb.com.br
-0.0.0.0 daniel.fazap.io.bb.com.br
-0.0.0.0 default.apps.openshift-nuvem.servicos.bb.com.br
-0.0.0.0 desempenho.bb.com.br
-0.0.0.0 desenv.io.bb.com.br
-0.0.0.0 dev.io.bb.com.br
-0.0.0.0 dev.kernel.io.bb.com.br
-0.0.0.0 developers-api.bb.com.br
-0.0.0.0 developers-backend.bb.com.br
-0.0.0.0 developers-forum.bb.com.br
-0.0.0.0 developers-piloto.bb.com.br
-0.0.0.0 developers.bb.com.br
-0.0.0.0 deveurope.bb.com.br
-0.0.0.0 devops.io.bb.com.br
-0.0.0.0 dict-ws.bb.com.br
-0.0.0.0 digital.bb.com.br
-0.0.0.0 djows.bb.com.br
-0.0.0.0 djows.hm.bb.com.br
-0.0.0.0 djowsdes.bb.com.br
-0.0.0.0 dmobi.bb.com.br
-0.0.0.0 ds.bb.com.br
-0.0.0.0 dsmidias.bb.com.br
-0.0.0.0 dsxusaprod.worldnet.intrabb.bb.com.br
-0.0.0.0 dsxusatest.worldnet.intrabb.bb.com.br
-0.0.0.0 dsxusauat.worldnet.intrabb.bb.com.br
-0.0.0.0 e-financeira.bb.com.br
-0.0.0.0 ead.ux.bb.com.br
-0.0.0.0 eficienciaverde.bb.com.br
-0.0.0.0 efn.bb.com.br
-0.0.0.0 elo-aquila.bb.com.br
-0.0.0.0 elo-qrcode-rpst-desenv.bb.com.br
-0.0.0.0 eloxpay.bb.com.br
-0.0.0.0 emissao-instantanea-cartao.bb.com.br
-0.0.0.0 eni.bb.com.br
-0.0.0.0 envio-embaixadores.bb.com.br
-0.0.0.0 estatico-externo.wbb.bb.com.br
-0.0.0.0 estatico-externo.wbb.hm.bb.com.br
-0.0.0.0 estatico.extranet.bb.com.br
-0.0.0.0 etrade.bb.com.br
-0.0.0.0 europa.bb.com.br
-0.0.0.0 evdi.bb.com.br
-0.0.0.0 eventos-omi.bb.com.br
-0.0.0.0 events-callback.eni.bb.com.br
-0.0.0.0 exchange.bb.com.br
-0.0.0.0 extrato-cartao.apps.bb.com.br
-0.0.0.0 extrato-cartao.vip.servicos.bb.com.br
-0.0.0.0 fabio.fazap.io.bb.com.br
-0.0.0.0 facematch-n.bb.com.br
-0.0.0.0 falecomigo.bb.com.br
-0.0.0.0 faturaourocard.bb.com.br
-0.0.0.0 faz.ai.bb.com.br
-0.0.0.0 faz.ai.desenv.bb.com.br
-0.0.0.0 fazai.bb.com.br
-0.0.0.0 fazai.desenv.bb.com.br
-0.0.0.0 fazai.eventos.bb.com.br
-0.0.0.0 fazai.hm.bb.com.br
-0.0.0.0 fazai.mobile.bb.com.br
-0.0.0.0 fazai.mobile.desenv.bb.com.br
-0.0.0.0 fazai.mobile.hm.bb.com.br
-0.0.0.0 fazai.voce.bb.com.br
-0.0.0.0 ferramentadeemails.bb.com.br
-0.0.0.0 fiesws.bb.com.br
-0.0.0.0 financiamentodecarro.bb.com.br
-0.0.0.0 flexy.bbremoto.bb.com.br
-0.0.0.0 fornecedor-api.bb.com.br
-0.0.0.0 fornecedor.bb.com.br
-0.0.0.0 fornecedor.piloto.bb.com.br
-0.0.0.0 fornecedores-manutencao.bb.com.br
-0.0.0.0 forum.developers.bb.com.br
-0.0.0.0 forum.suporte.vpn.bb.com.br
-0.0.0.0 ftp.gmtedi.bb.com.br
-0.0.0.0 ftp.gmtedi.extranet.bb.com.br
-0.0.0.0 ftp.gmtedi.extranet.hm.bb.com.br
-0.0.0.0 ftp.gmtedi.hm.bb.com.br
-0.0.0.0 ftps.gmtedi.bb.com.br
-0.0.0.0 functions.carteirabb.hm.bb.com.br
-0.0.0.0 gamepensa.bb.com.br
-0.0.0.0 garoupinha.dev.io.bb.com.br
-0.0.0.0 garoupinha.io.bb.com.br
-0.0.0.0 gatetms.bb.com.br
-0.0.0.0 gcsks.bb.com.br
-0.0.0.0 gcsks.hm.bb.com.br
-0.0.0.0 gemalto-cartoes-ws.bb.com.br
-0.0.0.0 geomaparural.bb.com.br
-0.0.0.0 geracao-informes-externo-estatico.aeb.internet.bb.com.br
-0.0.0.0 gerador-resumos.cse.servicos.bb.com.br
-0.0.0.0 gerem.intranet.bb.com.br
-0.0.0.0 gestao.spid.bb.com.br
-0.0.0.0 gestao.spid.hm.bb.com.br
-0.0.0.0 gestao.vantagens.bb.com.br
-0.0.0.0 gestorestadual.bb.com.br
-0.0.0.0 gestorfederal.bb.com.br
-0.0.0.0 gmtas2asia.bb.com.br
-0.0.0.0 gmtas2bb.bb.com.br
-0.0.0.0 gmtas2bb.hm.bb.com.br
-0.0.0.0 gmtedi.bb.com.br
-0.0.0.0 gmtedi.extranet.bb.com.br
-0.0.0.0 gmtedi.extranet.hm.bb.com.br
-0.0.0.0 gmtedi.hm.bb.com.br
-0.0.0.0 governanca.bb.com.br
-0.0.0.0 governanca2.bb.com.br
-0.0.0.0 gpa.servicos.bb.com.br
-0.0.0.0 gtw.dev.io.bb.com.br
-0.0.0.0 gtw.io.bb.com.br
-0.0.0.0 hbk.bb.com.br
-0.0.0.0 hbk.desenv.bb.com.br
-0.0.0.0 helpcenter.bb.com.br
-0.0.0.0 hm.io.bb.com.br
-0.0.0.0 hobb.dev.io.bb.com.br
-0.0.0.0 hobb.io.bb.com.br
-0.0.0.0 hotsite-api.wbb.bb.com.br
-0.0.0.0 hpa0egifts01.hom.bb.com.br
-0.0.0.0 hxl1mdm00002.dispositivos.bb.com.br
-0.0.0.0 ibto.bb.com.br
-0.0.0.0 id.bb.com.br
-0.0.0.0 idbb.bb.com.br
-0.0.0.0 idhtm.bb.com.br
-0.0.0.0 idol.api.web.bb.com.br
-0.0.0.0 igor.fazap.io.bb.com.br
-0.0.0.0 im.bb.com.br
-0.0.0.0 imgs1.bb.com.br
-0.0.0.0 imobiliario.bb.com.br
-0.0.0.0 imovel.bb.com.br
-0.0.0.0 infra.io.bb.com.br
-0.0.0.0 ingress-wls-aapj.apps.nuvem.bb.com.br
-0.0.0.0 ingress-wls-outros.apps.nuvem.bb.com.br
-0.0.0.0 ingress.apps.nuvem.hm.bb.com.br
-0.0.0.0 ingress.hm-1.nuvem.hm.bb.com.br
-0.0.0.0 ingress.intersolucoes.svc.nuvem.bb.com.br
-0.0.0.0 ingress.k8s-canais-prd.nuvem.bb.com.br
-0.0.0.0 ingress.k8s-homologacao.hm.bb.com.br
-0.0.0.0 ingress.svc-outros.nuvem.bb.com.br
-0.0.0.0 insurance.dev.io.bb.com.br
-0.0.0.0 insurance.io.bb.com.br
-0.0.0.0 integra-api.dab.bb.com.br
-0.0.0.0 integra.bb.com.br
-0.0.0.0 integracao-educa.bb.com.br
-0.0.0.0 integracao.bb.com.br
-0.0.0.0 internacional.bb.com.br
-0.0.0.0 intra.bb.com.br
-0.0.0.0 intranetusa.worldnet.intrabb.bb.com.br
-0.0.0.0 investalk.bb.com.br
-0.0.0.0 investimentos.bb.com.br
-0.0.0.0 investimentos.desenv.bb.com.br
-0.0.0.0 investimentos.hm.bb.com.br
-0.0.0.0 investimentospiloto.bb.com.br
-0.0.0.0 io.bb.com.br
-0.0.0.0 ipa.bb.com.br
-0.0.0.0 ir-pdf-generator.aeb.internet.bb.com.br
-0.0.0.0 ir.bb.com.br
-0.0.0.0 itp.homologa.of.bb.com.br
-0.0.0.0 itp.of.bb.com.br
-0.0.0.0 japao.fatca.bb.com.br
-0.0.0.0 jp.fazap.io.bb.com.br
-0.0.0.0 juridico.bb.com.br
-0.0.0.0 kernel.dev.io.bb.com.br
-0.0.0.0 kernel.io.bb.com.br
-0.0.0.0 kernel.pd.io.bb.com.br
-0.0.0.0 kodiak-engine.mov.bb.com.br
-0.0.0.0 kodiak-engine.mov.desenv.bb.com.br
-0.0.0.0 kodiak-engine.mov.hm.bb.com.br
-0.0.0.0 lab.io.bb.com.br
-0.0.0.0 labblite.bb.com.br
-0.0.0.0 lancamoedas.bb.com.br
-0.0.0.0 leads.api.web.bb.com.br
-0.0.0.0 licitacoes-e2.bb.com.br
-0.0.0.0 licitacoes-e2.piloto.bb.com.br
-0.0.0.0 licitacoes.bb.com.br
-0.0.0.0 lis.bbremoto.bb.com.br
-0.0.0.0 lmc.bb.com.br
-0.0.0.0 login.bb.com.br
-0.0.0.0 login.extranet.bb.com.br
-0.0.0.0 login.hm.bb.com.br
-0.0.0.0 loginapi.bb.com.br
-0.0.0.0 loginapi.hm.bb.com.br
-0.0.0.0 loginbb.bb.com.br
-0.0.0.0 logincdg.bb.com.br
-0.0.0.0 logincompe.bb.com.br
-0.0.0.0 logincorreio.bb.com.br
-0.0.0.0 loginweb.bb.com.br
-0.0.0.0 logonpj.bb.com.br
-0.0.0.0 loja.bb.back.ndp.bb.com.br
-0.0.0.0 loja.bb.banner.ndp.bb.com.br
-0.0.0.0 lon.bbremoto.bb.com.br
-0.0.0.0 lowcode.api.bb.com.br
-0.0.0.0 lpzsrvapp1.bb.com.br
-0.0.0.0 lyncdiscover.bb.com.br
-0.0.0.0 mad.bb.com.br
-0.0.0.0 madrarfw.us.bb.com.br
-0.0.0.0 mailer01.bb.com.br
-0.0.0.0 mailer02.bb.com.br
-0.0.0.0 mailer1.bb.com.br
-0.0.0.0 mailer2.bb.com.br
-0.0.0.0 mapa.rcp.bb.com.br
-0.0.0.0 matomo.otr.apps.bb.com.br
-0.0.0.0 mdes-ws-desenv.bb.com.br
-0.0.0.0 mdes-ws.bb.com.br
-0.0.0.0 mdmcorreio.bb.com.br
-0.0.0.0 mdmcorreio.hm.bb.com.br
-0.0.0.0 mdmcorreioe.bb.com.br
-0.0.0.0 mdmgateway.bb.com.br
-0.0.0.0 mdmgateway.hm.bb.com.br
-0.0.0.0 mdmgatewayint.hm.bb.com.br
-0.0.0.0 mdmid.bb.com.br
-0.0.0.0 mdmid.hm.bb.com.br
-0.0.0.0 mdmservicos.bb.com.br
-0.0.0.0 mdmservicos.hm.bb.com.br
-0.0.0.0 medley.nuvem.bb.com.br
-0.0.0.0 merchandising.bb.com.br
-0.0.0.0 merge.bb.com.br
-0.0.0.0 merlin.bb.com.br
-0.0.0.0 message.dev.io.bb.com.br
-0.0.0.0 message.io.bb.com.br
-0.0.0.0 meusite.sharepoint.bb.com.br
-0.0.0.0 meusuporte.bb.com.br
-0.0.0.0 miabisrarfw.us.bb.com.br
-0.0.0.0 miasaccx01p.worldnet.intrabb.bb.com.br
-0.0.0.0 miasacm01p.worldnet.intrabb.bb.com.br
-0.0.0.0 misp-elbb.bb.com.br
-0.0.0.0 misp.bb.com.br
-0.0.0.0 mob.hm.bb.com.br
-0.0.0.0 mobi.bb.com.br
-0.0.0.0 mobi.desenv.bb.com.br
-0.0.0.0 mobi2.bb.com.br
-0.0.0.0 mobi2.desenv.bb.com.br
-0.0.0.0 mobiaai.bb.com.br
-0.0.0.0 mobiaai.desenv.bb.com.br
-0.0.0.0 mobiaai.hm.bb.com.br
-0.0.0.0 mobile-api.bb.com.br
-0.0.0.0 mobile-portalcredito.bb.com.br
-0.0.0.0 mobile.api.bb.com.br
-0.0.0.0 mobile.bb.com.br
-0.0.0.0 mobile.geomaparural.bb.com.br
-0.0.0.0 mobile.hm.bb.com.br
-0.0.0.0 mobilecoban.bb.com.br
-0.0.0.0 mobilecoban.desenv.bb.com.br
-0.0.0.0 mobilecoban.hm.bb.com.br
-0.0.0.0 mobilecoban2.bb.com.br
-0.0.0.0 mobilepilotopj.bb.com.br
-0.0.0.0 mobileprojeto.hm.bb.com.br
-0.0.0.0 mobileteste.hm.bb.com.br
-0.0.0.0 mobipj.bb.com.br
-0.0.0.0 mobipj.desenv.bb.com.br
-0.0.0.0 mobipj.hm.bb.com.br
-0.0.0.0 mobipj2.bb.com.br
-0.0.0.0 mobipjprojeto.hm.bb.com.br
-0.0.0.0 mobipjteste.hm.bb.com.br
-0.0.0.0 moedas.bb.com.br
-0.0.0.0 momentosestilo.bb.com.br
-0.0.0.0 mov-bundle-repo.bb.com.br
-0.0.0.0 mov-bundle-repo.desenv.bb.com.br
-0.0.0.0 mov-bundle-repo.hm.bb.com.br
-0.0.0.0 mov.bb.com.br
-0.0.0.0 mov.intranet.bb.com.br
-0.0.0.0 mov.servicos.bb.com.br
-0.0.0.0 mpag.bb.com.br
-0.0.0.0 mpeweek.bb.com.br
-0.0.0.0 mtls.api.bb.com.br
-0.0.0.0 mtls.api.desenv.bb.com.br
-0.0.0.0 mtls.api.hm.bb.com.br
-0.0.0.0 nac.servicos.bb.com.br
-0.0.0.0 nac1.bb.com.br
-0.0.0.0 nac10.bb.com.br
-0.0.0.0 nac11.bb.com.br
-0.0.0.0 nac12.bb.com.br
-0.0.0.0 nac13.bb.com.br
-0.0.0.0 nac14.bb.com.br
-0.0.0.0 nac15.bb.com.br
-0.0.0.0 nac16.bb.com.br
-0.0.0.0 nac2.bb.com.br
-0.0.0.0 nac3.bb.com.br
-0.0.0.0 nac4.bb.com.br
-0.0.0.0 nac5.bb.com.br
-0.0.0.0 nac6.bb.com.br
-0.0.0.0 nac7.bb.com.br
-0.0.0.0 nac8.bb.com.br
-0.0.0.0 nac9.bb.com.br
-0.0.0.0 namesmavibe.bb.com.br
-0.0.0.0 negocio.dev.io.bb.com.br
-0.0.0.0 negocio.io.bb.com.br
-0.0.0.0 netbol.bb.com.br
-0.0.0.0 nia-piloto.cfe.bb.com.br
-0.0.0.0 nia.bb.com.br
-0.0.0.0 nia.cfe.hm.bb.com.br
-0.0.0.0 nuvem.desenv.bb.com.br
-0.0.0.0 nykpma101.bb.com.br
-0.0.0.0 o365edge.bb.com.br
-0.0.0.0 o365hibrido.bb.com.br
-0.0.0.0 oauth-int.desenv.bb.com.br
-0.0.0.0 oauth.bb.com.br
-0.0.0.0 oauth.desenv.bb.com.br
-0.0.0.0 oauth.hm.bb.com.br
-0.0.0.0 oauth.sandbox.bb.com.br
-0.0.0.0 oauth2.desenv.bb.com.br
-0.0.0.0 obomdobanco.bb.com.br
-0.0.0.0 oci.bb.com.br
-0.0.0.0 ocorrenciasccf.bb.com.br
-0.0.0.0 oferta-sectigo.bb.com.br
-0.0.0.0 oferta.bb.com.br
-0.0.0.0 ofertasmpeweek.bb.com.br
-0.0.0.0 officed.bb.com.br
-0.0.0.0 oftp.gmtedi.bb.com.br
-0.0.0.0 openbanking.api.bb.com.br
-0.0.0.0 openbanking.bb.com.br
-0.0.0.0 opendata-api.bb.com.br
-0.0.0.0 opendata.api.bb.com.br
-0.0.0.0 operacoes.mov.bb.com.br
-0.0.0.0 operacoes.mov.hm.bb.com.br
-0.0.0.0 orlpma101.bb.com.br
-0.0.0.0 orlsaccx01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsacm01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsacm02p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsacup01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsaexpc01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsaexpe01p.us.bb.com.br
-0.0.0.0 orlsaexpe01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsafwext01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsavm01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsawebex01p.worldnet.intrabb.bb.com.br
-0.0.0.0 orlsawebex02p.worldnet.intrabb.bb.com.br
-0.0.0.0 osa.bbremoto.bb.com.br
-0.0.0.0 oss.bb.com.br
-0.0.0.0 otsti.bb.com.br
-0.0.0.0 pagaroureceber.bb.com.br
-0.0.0.0 pagparceiro-v2.bb.com.br
-0.0.0.0 painel.bb.com.br
-0.0.0.0 painel.hm.bb.com.br
-0.0.0.0 paraguay.fatca.bb.com.br
-0.0.0.0 parceiros-bundle-repo.bb.com.br
-0.0.0.0 parceiros-bundle-repo.desenv.bb.com.br
-0.0.0.0 parceiros-bundle-repo.hm.bb.com.br
-0.0.0.0 parceiros-bundle-repo2.bb.com.br
-0.0.0.0 pensa.bb.com.br
-0.0.0.0 pesit.gmtedi.bb.com.br
-0.0.0.0 pesquisa-api.pux.servicos.bb.com.br
-0.0.0.0 pesquisa.bb.com.br
-0.0.0.0 pesquisa.suporte.bb.com.br
-0.0.0.0 pix-indireto-hm.bb.com.br
-0.0.0.0 pix-indireto.bb.com.br
-0.0.0.0 plataforma-gam.bb.com.br
-0.0.0.0 plataforma-gam.extranet.bb.com.br
-0.0.0.0 plataforma-gam.hm.bb.com.br
-0.0.0.0 plataforma.extranet.bb.com.br
-0.0.0.0 plataformadamarca.bb.com.br
-0.0.0.0 portal.api.web.bb.com.br
-0.0.0.0 portal.bb.com.br
-0.0.0.0 portal.deveurope.bb.com.br
-0.0.0.0 portal.ingress.k8s-homologacao.hm.bb.com.br
-0.0.0.0 portalcredito.bb.com.br
-0.0.0.0 portaldecredito.bb.com.br
-0.0.0.0 portaldecreditopiloto.bb.com.br
-0.0.0.0 portaldovisitante.bb.com.br
-0.0.0.0 portaldsextranet.dsc.bb.com.br
-0.0.0.0 poupanca.dev.io.bb.com.br
-0.0.0.0 poupanca.io.bb.com.br
-0.0.0.0 ppa0egift001.dispositivos.bb.com.br
-0.0.0.0 pronampe.bb.com.br
-0.0.0.0 prov.plataforma-gam.bb.com.br
-0.0.0.0 prov.plataforma-gam.hm.bb.com.br
-0.0.0.0 pstlogs.bb.com.br
-0.0.0.0 publicador-pesquisa.cse.intranet.bb.com.br
-0.0.0.0 publicador.developers.bb.com.br
-0.0.0.0 pve.bb.com.br
-0.0.0.0 pxl0cmse0001.bb.com.br
-0.0.0.0 pxl0cmse0002.bb.com.br
-0.0.0.0 pxl1mdm00003.dispositivos.bb.com.br
-0.0.0.0 pxl1mdm00004.dispositivos.bb.com.br
-0.0.0.0 pxl1mdm00005.dispositivos.bb.com.br
-0.0.0.0 qrcodepix-assinador-h.bb.com.br
-0.0.0.0 qrcodepix-assinador.bb.com.br
-0.0.0.0 qrcodepix-h.bb.com.br
-0.0.0.0 qrcodepix.bb.com.br
-0.0.0.0 ra1.bb.com.br
-0.0.0.0 ra2.bb.com.br
-0.0.0.0 rcp-vantagens-ws.bb.com.br
-0.0.0.0 rcp-visa-ofertas.bb.com.br
-0.0.0.0 redirect.of.bb.com.br
-0.0.0.0 registro-contratos-detrans.bb.com.br
-0.0.0.0 rendimento.dev.io.bb.com.br
-0.0.0.0 rendimento.io.bb.com.br
-0.0.0.0 renegociacao.bb.com.br
-0.0.0.0 research.bb.com.br
-0.0.0.0 revistaestilo.bb.com.br
-0.0.0.0 ri.bb.com.br
-0.0.0.0 rppscenso.bb.com.br
-0.0.0.0 s3.bb.com.br
-0.0.0.0 s3.cmu.hm.bb.com.br
-0.0.0.0 s3.cmu.servicos.bb.com.br
-0.0.0.0 s3.dev.io.bb.com.br
-0.0.0.0 s3.io.bb.com.br
-0.0.0.0 s3.servicos.bb.com.br
-0.0.0.0 s4.hm.bb.com.br
-0.0.0.0 s4.servicos.bb.com.br
-0.0.0.0 sanctionfilter-uat.hm.bb.com.br
-0.0.0.0 sanctionfilter.bb.com.br
-0.0.0.0 sandbox.bb.com.br
-0.0.0.0 sandboxapis.deveurope.bb.com.br
-0.0.0.0 sbcbsb01.bb.com.br
-0.0.0.0 sbcint.bb.com.br
-0.0.0.0 sbcint01.bb.com.br
-0.0.0.0 sbcint02.bb.com.br
-0.0.0.0 securemail.bb.com.br
-0.0.0.0 seg.bb.com.br
-0.0.0.0 seguridade.dev.io.bb.com.br
-0.0.0.0 seguridade.io.bb.com.br
-0.0.0.0 sentimento.bb.com.br
-0.0.0.0 servicemesh.dev.io.bb.com.br
-0.0.0.0 servicemesh.io.bb.com.br
-0.0.0.0 services.dipes.intranet.bb.com.br
-0.0.0.0 servicos.geomaparural.bb.com.br
-0.0.0.0 seuze.bbcloud.io.bb.com.br
-0.0.0.0 seuze.desenv.bbcloud.io.bb.com.br
-0.0.0.0 seuze.desenv.io.bb.com.br
-0.0.0.0 seuze.dev.io.bb.com.br
-0.0.0.0 seuze.io.bb.com.br
-0.0.0.0 sfbaccess01.bb.com.br
-0.0.0.0 sfbaccess02.bb.com.br
-0.0.0.0 sfbdialin.bb.com.br
-0.0.0.0 sfblsweb01.bb.com.br
-0.0.0.0 sfblsweb02.bb.com.br
-0.0.0.0 sfbmeet.bb.com.br
-0.0.0.0 sfbwacweb01.bb.com.br
-0.0.0.0 sfbwacweb02.bb.com.br
-0.0.0.0 sfbwebcon01.bb.com.br
-0.0.0.0 sfbwebcon02.bb.com.br
-0.0.0.0 sftp.gmtedi.bb.com.br
-0.0.0.0 sftp.gmtedi.hm.bb.com.br
-0.0.0.0 sgo.bbremoto.bb.com.br
-0.0.0.0 sharepoint.bb.com.br
-0.0.0.0 show.zeneto.api.bb.com.br
-0.0.0.0 show.zeneto.bb.com.br
-0.0.0.0 simula-imob-ws.bb.com.br
-0.0.0.0 sip.bb.com.br
-0.0.0.0 solbot.bb.com.br
-0.0.0.0 solbot.hm.bb.com.br
-0.0.0.0 solbot.sol.hm.bb.com.br
-0.0.0.0 solicitacao-patrocinio.bb.com.br
-0.0.0.0 soliciteseucartao.bb.com.br
-0.0.0.0 space.bb.com.br
-0.0.0.0 spid.bb.com.br
-0.0.0.0 srdfmailer01.bb.com.br
-0.0.0.0 srwwpl01012.worldnet.intrabb.bb.com.br
-0.0.0.0 staging.dev.io.bb.com.br
-0.0.0.0 staging.io.bb.com.br
-0.0.0.0 stat.bb.com.br
-0.0.0.0 status.bb.com.br
-0.0.0.0 status.iga.bb.com.br
-0.0.0.0 superapp.mov.bb.com.br
-0.0.0.0 superapp.mov.intranet.bb.com.br
-0.0.0.0 superapp.mov.servicos.bb.com.br
-0.0.0.0 suporte.bb.com.br
-0.0.0.0 suporte.vpn.bb.com.br
-0.0.0.0 survey.bb.com.br
-0.0.0.0 svworl01vc02.worldnet.intrabb.bb.com.br
-0.0.0.0 svwwpl01htc0002.worldnet.intrabb.bb.com.br
-0.0.0.0 svwwpl01htc0003.worldnet.intrabb.bb.com.br
-0.0.0.0 svwwpl01vc02.worldnet.intrabb.bb.com.br
-0.0.0.0 teams-bot.nia.hm.bb.com.br
-0.0.0.0 teamsbot.desenv.bb.com.br
-0.0.0.0 teamsbot.hm.bb.com.br
-0.0.0.0 tkn.us.bb.com.br
-0.0.0.0 tko.bbremoto.bb.com.br
-0.0.0.0 tmpayments.bb.com.br
-0.0.0.0 toolchain.dev.io.bb.com.br
-0.0.0.0 toolchain.io.bb.com.br
-0.0.0.0 trabalhoremoto.bb.com.br
-0.0.0.0 trade.bb.com.br
-0.0.0.0 transaction-edge.nia.hm.bb.com.br
-0.0.0.0 transicao.bb.com.br
-0.0.0.0 transicaogov.bb.com.br
-0.0.0.0 trato.bb.com.br
-0.0.0.0 traveler.bb.com.br
-0.0.0.0 traveler.hm.bb.com.br
-0.0.0.0 uav.bb.com.br
-0.0.0.0 up.bb.com.br
-0.0.0.0 us.bb.com.br
-0.0.0.0 usmeet.bb.com.br
-0.0.0.0 uswebmeet.bb.com.br
-0.0.0.0 ux-api.pux.intranet.bb.com.br
-0.0.0.0 ux.bb.com.br
-0.0.0.0 validacao.bb.com.br
-0.0.0.0 validador-documentos.wbb.bb.com.br
-0.0.0.0 valoracao-rural.bb.com.br
-0.0.0.0 valordebensrurais.bb.com.br
-0.0.0.0 vantagens-api.apps.bb.com.br
-0.0.0.0 vantagens-cadastro-api.rcp.bb.com.br
-0.0.0.0 vantagens-gateway-api.rcp.bb.com.br
-0.0.0.0 vantagens-integracao-iib-api.rcp.bb.com.br
-0.0.0.0 vantagens-seguranca-api.rcp.bb.com.br
-0.0.0.0 vantagens-ws.bb.com.br
-0.0.0.0 vantagens.gateway.apw.api.rcp.bb.com.br
-0.0.0.0 vbv.bb.com.br
-0.0.0.0 vdictx.bb.com.br
-0.0.0.0 visa-applepay-ws-desenv.bb.com.br
-0.0.0.0 visa-token-aprovis-ws-desenv.bb.com.br
-0.0.0.0 visa-token-aprovis-ws.bb.com.br
-0.0.0.0 wallet.bb.com.br
-0.0.0.0 wallet.desenv.bb.com.br
-0.0.0.0 wallet.hm.bb.com.br
-0.0.0.0 wallet.piloto.bb.com.br
-0.0.0.0 wap.bb.com.br
-0.0.0.0 wap2.bb.com.br
-0.0.0.0 web.deveurope.bb.com.br
-0.0.0.0 web.search.api.bb.com.br
-0.0.0.0 webconf.bb.com.br
-0.0.0.0 webexusa.bb.com.br
-0.0.0.0 webxadmin.worldnet.intrabb.bb.com.br
-0.0.0.0 wifi.bb.com.br
-0.0.0.0 wifi.us.bb.com.br
-0.0.0.0 wifi1.bb.com.br
-0.0.0.0 wifi2.bb.com.br
-0.0.0.0 wifi3.bb.com.br
-0.0.0.0 wifi4.bb.com.br
-0.0.0.0 wifi5.bb.com.br
-0.0.0.0 wifi6.bb.com.br
-0.0.0.0 wifi7.bb.com.br
-0.0.0.0 wifiag.bb.com.br
-0.0.0.0 wififunci.bb.com.br
-0.0.0.0 wifigepes.bb.com.br
-0.0.0.0 wifilabbs.bb.com.br
-0.0.0.0 worldnet.intrabb.bb.com.br
-0.0.0.0 worldnetchprod.bb.com.br
-0.0.0.0 wplsacm01p.worldnet.intrabb.bb.com.br
-0.0.0.0 wplsacup01p.worldnet.intrabb.bb.com.br
-0.0.0.0 wplsafwext01p.worldnet.intrabb.bb.com.br
-0.0.0.0 wplsavm01p.worldnet.intrabb.bb.com.br
-0.0.0.0 www-com.bb.com.br
-0.0.0.0 www100.bb.com.br
-0.0.0.0 www101.bb.com.br
-0.0.0.0 www11.bb.com.br
-0.0.0.0 www12.bb.com.br
-0.0.0.0 www13.bb.com.br
-0.0.0.0 www14.bb.com.br
-0.0.0.0 www15.bb.com.br
-0.0.0.0 www16.bb.com.br
-0.0.0.0 www17.bb.com.br
-0.0.0.0 www18.bb.com.br
-0.0.0.0 www19.bb.com.br
-0.0.0.0 www2.hm.bb.com.br
-0.0.0.0 www20.bb.com.br
-0.0.0.0 www22.bb.com.br
-0.0.0.0 www24.bb.com.br
-0.0.0.0 www25.bb.com.br
-0.0.0.0 www26.bb.com.br
-0.0.0.0 www27.bb.com.br
-0.0.0.0 www28.bb.com.br
-0.0.0.0 www30.bb.com.br
-0.0.0.0 www31.bb.com.br
-0.0.0.0 www32.bb.com.br
-0.0.0.0 www36.bb.com.br
-0.0.0.0 www36.hm.bb.com.br
-0.0.0.0 www37.bb.com.br
-0.0.0.0 www40.bb.com.br
-0.0.0.0 www41.bb.com.br
-0.0.0.0 www42.bb.com.br
-0.0.0.0 www43.bb.com.br
-0.0.0.0 www45.bb.com.br
-0.0.0.0 www46.bb.com.br
-0.0.0.0 www47.bb.com.br
-0.0.0.0 www47piloto.bb.com.br
-0.0.0.0 www49.bb.com.br
-0.0.0.0 www50.bb.com.br
-0.0.0.0 www51.bb.com.br
-0.0.0.0 www52.bb.com.br
-0.0.0.0 www57.bb.com.br
-0.0.0.0 www58.bb.com.br
-0.0.0.0 www60.bb.com.br
-0.0.0.0 www61.bb.com.br
-0.0.0.0 www63.bb.com.br
-0.0.0.0 www65.bb.com.br
-0.0.0.0 www66.bb.com.br
-0.0.0.0 www70.bb.com.br
-0.0.0.0 www71.bb.com.br
-0.0.0.0 www72.bb.com.br
-0.0.0.0 www73.bb.com.br
-0.0.0.0 www74.bb.com.br
-0.0.0.0 www75.bb.com.br
-0.0.0.0 www8.bb.com.br
-0.0.0.0 www80.bb.com.br
-0.0.0.0 www81.bb.com.br
-0.0.0.0 www82.bb.com.br
-0.0.0.0 www83.bb.com.br
-0.0.0.0 www84.bb.com.br
-0.0.0.0 www85.bb.com.br
-0.0.0.0 www86.bb.com.br
-0.0.0.0 www87.bb.com.br
-0.0.0.0 www92.bb.com.br
-0.0.0.0 www93.bb.com.br
-0.0.0.0 www94.bb.com.br
-0.0.0.0 www95.bb.com.br
-0.0.0.0 www96.bb.com.br
-0.0.0.0 www97.bb.com.br
-0.0.0.0 www98.bb.com.br
-0.0.0.0 www99.bb.com.br
-0.0.0.0 xan.bbremoto.bb.com.br
-0.0.0.0 ze.fazap.io.bb.com.br
+LPZSRVAPP1.bb.com.br
+Lyncdiscover.bb.com.br
+MIASACCX01P.worldnet.intrabb.bb.com.br
+ORLSACCX01P.worldnet.intrabb.bb.com.br
+ORLSACM01P.worldnet.intrabb.bb.com.br
+ORLSAEXPC01P.worldnet.intrabb.bb.com.br
+ORLSAEXPE01P.us.bb.com.br
+ORLSAEXPE01P.worldnet.intrabb.bb.com.br
+SRWWPL01012.worldnet.intrabb.bb.com.br
+SVWORL01CRS01.bb.com.br
+SVWWPL01HTC0002.worldnet.intrabb.bb.com.br
+SVWWPL01HTC0003.worldnet.intrabb.bb.com.br
+Sfbaccess01.bb.com.br
+Sfbdialin.bb.com.br
+Sfblsweb01.bb.com.br
+Sfbmeet.bb.com.br
+Sfbwacweb01.bb.com.br
+Sfbwebcon01.bb.com.br
+Sip.bb.com.br
+WPLSAVM01P.worldnet.intrabb.bb.com.br
+WPLSAWLC01P.worldnet.intrabb.bb.com.br
+aapj.bb.com.br
+aapjd.bb.com.br
+aapjd2.bb.com.br
+abaco.bb.com.br
+accounts.bb.com.br
+accounts.hm.bb.com.br
+accountsweb.bb.com.br
+acesso.bb.com.br
+acesso.hm.bb.com.br
+acl-cipr2c3-hm.bb.com.br
+acl-cipr2c3.bb.com.br
+adapter-tw.nia.hm.bb.com.br
+adapter-tw.nia.servicos.bb.com.br
+adapter-wa.nia.bb.com.br
+adapter-wa.nia.hm.bb.com.br
+adeyabb.bb.com.br
+adfs.bb.com.br
+adm.merge.bb.com.br
+adm.painel.bb.com.br
+adm.painel.hm.bb.com.br
+admin.deveurope.bb.com.br
+admin.extensao.bb.com.br
+admin.namesmavibe.bb.com.br
+admin.sharepoint.bb.com.br
+agn-ar.nxr.bb.com.br
+agn-ar.nxr.hm.bb.com.br
+agn.bb.com.br
+agrobot-api.bb.com.br
+agrobot-api.hm.bb.com.br
+agrobot-api.otr.apps.bb.com.br
+agrobot-backend.otr.apps.bb.com.br
+agrobot-calculadora-fotovoltaica-cse.servicos.bb.com.br
+agrobot-media.agrobot-api.otr.apps.bb.com.br
+agrobot-media.agrobot.otr.apps.bb.com.br
+agrobot-media.bb.com.br
+agrobot-media.hm.bb.com.br
+agrobot.otr.apps.bb.com.br
+agrobot.policy.cse.bb.com.br
+agrobotbackend.otr.apps.bb.com.br
+alscoban.bb.com.br
+ama.bb.com.br
+ama.desenv.bb.com.br
+ambbiencia.bb.com.br
+ana.fazap.io.bb.com.br
+analise-comentarios.cse.bb.com.br
+antispam.bb.com.br
+api-agro.bb.com.br
+api-cedula-produto-rural.bb.com.br
+api-cooperativas.bb.com.br
+api-covid.bb.com.br
+api-dadosabertos-ws.bb.com.br
+api-developers.bb.com.br
+api-extratos.bb.com.br
+api-fornecedor.bb.com.br
+api-ip.bb.com.br
+api-ip.desenv.bb.com.br
+api-omni-ccaas.bb.com.br
+api-pix.bb.com.br
+api-pix.hm.bb.com.br
+api-simulador-credito-imobiliario.bb.com.br
+api-spoofing-controller-senhazero-external.nia.desenv.bb.com.br
+api-voucher.rcp.bb.com.br
+api.adm.painel.bb.com.br
+api.adm.painel.hm.bb.com.br
+api.ana.painel.bb.com.br
+api.ana.painel.hm.bb.com.br
+api.bb.com.br
+api.bff.coban.cdc.hm.bb.com.br
+api.cmu.servicos.bb.com.br
+api.desenv.bb.com.br
+api.encontre.o.bb.web.bb.com.br
+api.exno.painel.bb.com.br
+api.exno.painel.hm.bb.com.br
+api.experimentos.bb.com.br
+api.extensao.bb.com.br
+api.externo.bb.com.br
+api.externo.desenv.bb.com.br
+api.externo.hm.bb.com.br
+api.extranet.bb.com.br
+api.extranet.desenv.bb.com.br
+api.extranet.hm.bb.com.br
+api.gmtedi.bb.com.br
+api.hm.bb.com.br
+api.ingress.k8s-homologacao.hm.bb.com.br
+api.integracao-educa.bb.com.br
+api.ite.painel.bb.com.br
+api.ite.painel.hm.bb.com.br
+api.merge.bb.com.br
+api.mobile.bb.com.br
+api.mobile.desenv.bb.com.br
+api.mobile.hm.bb.com.br
+api.namesmavibe.bb.com.br
+api.openbanking.bb.com.br
+api.openbanking.desenv.bb.com.br
+api.openbanking.hm.bb.com.br
+api.opendata.desenv.bb.com.br
+api.opendata.hm.bb.com.br
+api.opf.painel.bb.com.br
+api.opf.painel.hm.bb.com.br
+api.painel.bb.com.br
+api.painel.hm.bb.com.br
+api.pux.bb.com.br
+api.sandbox.bb.com.br
+api.teamsbot.desenv.bb.com.br
+api.teamsbot.hm.bb.com.br
+api.vantagens.rcp.bb.com.br
+api.webhook.hm.bb.com.br
+api2.bb.com.br
+apigw.api.bb.com.br
+apis.deveurope.bb.com.br
+apmanalytics.bb.com.br
+apoio.developers.bb.com.br
+app-cartao-bundle.vip.servicos.bb.com.br
+app.developers.bb.com.br
+app.merge.bb.com.br
+app.painel.bb.com.br
+app.painel.hm.bb.com.br
+appdipes.bb.com.br
+applepay.bb.com.br
+apps.bb.com.br
+apps.dev.io.bb.com.br
+apps.io.bb.com.br
+apps.openshift-nuvem.servicos.bb.com.br
+arq3.dev.io.bb.com.br
+arq3.io.bb.com.br
+arrecadacao-ws.bb.com.br
+as2.gmtedi.bb.com.br
+as2.gmtedi.hm.bb.com.br
+aso-digital.arh.bb.com.br
+assistentevirtual.bb.com.br
+assistentevirtual2.bb.com.br
+aut.merge.bb.com.br
+autenticacao.bb.com.br
+autenticacao.hm.bb.com.br
+auth.merge.bb.com.br
+auth.painel.bb.com.br
+auth.painel.hm.bb.com.br
+authn.bb.com.br
+authn.gcs.intranet.bb.com.br
+authn.hm.bb.com.br
+autoatendimento.bb.com.br
+autoatendimento2.bb.com.br
+autoatendimento3.bb.com.br
+autodiscover.bb.com.br
+b-cadastros.bb.com.br
+b2b.gmtedi.bb.com.br
+b2b.gmtedi.extranet.bb.com.br
+b2b.gmtedi.hm.bb.com.br
+banco-ny-fw-external01.worldnet.intrabb.bb.com.br
+bb.com.br
+bbaguabrasil.bb.com.br
+bbapj.bb.com.br
+bbcartilhamcmv.bb.com.br
+bbcustody-qa.bb.com.br
+bbcustody.bb.com.br
+bbcustodyi-qa.bb.com.br
+bbcustodyi.bb.com.br
+bbeconomiaemfoco.bb.com.br
+bbfunci.bb.com.br
+bbjovem.bb.com.br
+bblam.bb.com.br
+bbremoto.bb.com.br
+bbremotoag.bb.com.br
+bbrtabackend.otr.apps.bb.com.br
+bbtm.bb.com.br
+bbtransportes.bb.com.br
+bbusa.bb.com.br
+bbwealthmanagement.bb.com.br
+bff.coban.cdc.hm.bb.com.br
+bifrost.cmu.servicos.bb.com.br
+blog.api.bb.com.br
+blog.api.search.bb.com.br
+blog.bb.com.br
+bot-cloud-piloto.bb.com.br
+bot-cloud.bb.com.br
+bot-cloud.desenv.bb.com.br
+bot-cloud.hm.bb.com.br
+bot-piloto.bb.com.br
+bot.bb.com.br
+bot.desenv.bb.com.br
+bot.hm.bb.com.br
+bpdipes.intranet.bb.com.br
+bpl.bb.com.br
+bpr-venda.bb.com.br
+bruno.fazap.io.bb.com.br
+bundle-simulacao-credito-cop.nuvem.bb.com.br
+cachessl.intranet.bb.com.br
+cacs.bb.com.br
+cacs83.bb.com.br
+cadastro.bbcloud.io.bb.com.br
+cadastro.desenv.bbcloud.io.bb.com.br
+cadastro.desenv.io.bb.com.br
+cadastro.dev.io.bb.com.br
+cadastro.io.bb.com.br
+cadastros.bb.com.br
+calculadora-fotovoltaica.nuvem.bb.com.br
+callbackforegon-ws.bb.com.br
+cartaodecredito.bb.com.br
+carteiradigital-piloto.bb.com.br
+carteiradigital.bb.com.br
+carteiradigital.desenv.bb.com.br
+carteiradigital.hm.bb.com.br
+carteiradigital2.bb.com.br
+cashbbe.bb.com.br
+cassiemdebate.bb.com.br
+cca.bb.com.br
+ccahom.bb.com.br
+cd.gmtedi.bb.com.br
+cd.gmtedi.extranet.bb.com.br
+cd.gmtedi.extranet.hm.bb.com.br
+cd.gmtedi.hm.bb.com.br
+cda.bb.com.br
+cdcernbr.bb.com.br
+cdcernhm.bb.com.br
+cdh.bb.com.br
+cdicpb16.bb.com.br
+cdicpb34.bb.com.br
+cdicpb36.bb.com.br
+cdicpb41.bb.com.br
+cdn.bb.com.br
+cdsecth1.bb.com.br
+cdsectp1.bb.com.br
+cerc-registradora.hm.bb.com.br
+cerc-webhook-desenv-ws.bb.com.br
+cerc-webhook-hm-ws.bb.com.br
+cficpb22.bb.com.br
+cficpb82.bb.com.br
+cficpbc1.bb.com.br
+cfs.bb.com.br
+cfsconsulate.bb.com.br
+cftsech1.bb.com.br
+checkout-notificacao-ws.bb.com.br
+checkout-pagamentos-webhook.bb.com.br
+cldomino0301.bb.com.br
+cldomino0302.bb.com.br
+cldomino0303.bb.com.br
+cldomino0401.bb.com.br
+cldomino0402.bb.com.br
+cldomino0403.bb.com.br
+cldomino0501.bb.com.br
+cldomino0502.bb.com.br
+cldomino0503.bb.com.br
+cldomino0601.bb.com.br
+cldomino0602.bb.com.br
+cldomino0603.bb.com.br
+cldomino0701.bb.com.br
+cldomino0702.bb.com.br
+cldomino0703.bb.com.br
+cldomino0801.bb.com.br
+cldomino0802.bb.com.br
+cldomino0803.bb.com.br
+cldomino0901.bb.com.br
+cldomino0902.bb.com.br
+cldomino0903.bb.com.br
+cldomino1001.bb.com.br
+cldomino1002.bb.com.br
+cldomino1003.bb.com.br
+cnd-auto-ws.bb.com.br
+coban-api.bb.com.br
+coban-api.desenv.bb.com.br
+coban-api2.desenv.bb.com.br
+cobancert.bb.com.br
+cobancert2.bb.com.br
+cobanpiloto-api.bb.com.br
+cobanpiloto.bb.com.br
+cobranca.bb.com.br
+colab.bb.com.br
+coligadas-seg.bb.com.br
+comunica-backend.miv.bb.com.br
+comunica.miv.bb.com.br
+comunidade.bb.com.br
+confirmacao.png.bb.com.br
+confirmacao.png.hm.bb.com.br
+connection-broker-api.ndp.bb.com.br
+connection-broker-api.ndp.hm.bb.com.br
+connections.bb.com.br
+console.medley.nuvem.bb.com.br
+console.nuvem.bb.com.br
+consulta-comentarios.cse.servicos.bb.com.br
+consultaparceiro.cnv.servicos.bb.com.br
+conta.dev.io.bb.com.br
+conta.io.bb.com.br
+containers.dipes.intranet.bb.com.br
+conteudodigital.bb.com.br
+convenios.bb.com.br
+conversao.rcp.bb.com.br
+conversao.rcp.hm.bb.com.br
+correio.bb.com.br
+correio101.bb.com.br
+correio2.bb.com.br
+correio201.bb.com.br
+correio301.bb.com.br
+correio302.bb.com.br
+correio303.bb.com.br
+correio401.bb.com.br
+correio402.bb.com.br
+correio403.bb.com.br
+correio501.bb.com.br
+correio502.bb.com.br
+correio503.bb.com.br
+correio601.bb.com.br
+correio602.bb.com.br
+correio603.bb.com.br
+correio701.bb.com.br
+correio702.bb.com.br
+correio703.bb.com.br
+correiomobile.bb.com.br
+correiomobilee.bb.com.br
+correioweb.bb.com.br
+correspondente.bb.com.br
+correspondente2.bb.com.br
+courier-ws.bb.com.br
+covid.bb.com.br
+cpag.dev.io.bb.com.br
+cpag.io.bb.com.br
+cpfweb.bb.com.br
+credito.dev.io.bb.com.br
+credito.io.bb.com.br
+creditoresponsavel.bb.com.br
+crmusa.worldnet.intrabb.bb.com.br
+cupom.vantagens.bb.com.br
+cva.bb.com.br
+cx.bb.com.br
+daniel.fazap.io.bb.com.br
+default.apps.openshift-nuvem.servicos.bb.com.br
+desempenho.bb.com.br
+desenv.io.bb.com.br
+dev.io.bb.com.br
+dev.kernel.io.bb.com.br
+developers-api.bb.com.br
+developers-backend.bb.com.br
+developers-forum.bb.com.br
+developers-piloto.bb.com.br
+developers.bb.com.br
+deveurope.bb.com.br
+devops.io.bb.com.br
+dict-ws.bb.com.br
+digital.bb.com.br
+djows.bb.com.br
+djows.hm.bb.com.br
+djowsdes.bb.com.br
+dmobi.bb.com.br
+ds.bb.com.br
+dsmidias.bb.com.br
+dsxusaprod.worldnet.intrabb.bb.com.br
+dsxusatest.worldnet.intrabb.bb.com.br
+dsxusauat.worldnet.intrabb.bb.com.br
+e-financeira.bb.com.br
+ead.ux.bb.com.br
+eficienciaverde.bb.com.br
+efn.bb.com.br
+elo-aquila.bb.com.br
+elo-qrcode-rpst-desenv.bb.com.br
+eloxpay.bb.com.br
+emissao-instantanea-cartao.bb.com.br
+eni.bb.com.br
+envio-embaixadores.bb.com.br
+estatico-externo.wbb.bb.com.br
+estatico-externo.wbb.hm.bb.com.br
+estatico.extranet.bb.com.br
+etrade.bb.com.br
+europa.bb.com.br
+evdi.bb.com.br
+eventos-omi.bb.com.br
+events-callback.eni.bb.com.br
+exchange.bb.com.br
+extrato-cartao.apps.bb.com.br
+extrato-cartao.vip.servicos.bb.com.br
+fabio.fazap.io.bb.com.br
+facematch-n.bb.com.br
+falecomigo.bb.com.br
+faturaourocard.bb.com.br
+faz.ai.bb.com.br
+faz.ai.desenv.bb.com.br
+fazai.bb.com.br
+fazai.desenv.bb.com.br
+fazai.eventos.bb.com.br
+fazai.hm.bb.com.br
+fazai.mobile.bb.com.br
+fazai.mobile.desenv.bb.com.br
+fazai.mobile.hm.bb.com.br
+fazai.voce.bb.com.br
+ferramentadeemails.bb.com.br
+fiesws.bb.com.br
+financiamentodecarro.bb.com.br
+flexy.bbremoto.bb.com.br
+fornecedor-api.bb.com.br
+fornecedor.bb.com.br
+fornecedor.piloto.bb.com.br
+fornecedores-manutencao.bb.com.br
+forum.developers.bb.com.br
+forum.suporte.vpn.bb.com.br
+ftp.gmtedi.bb.com.br
+ftp.gmtedi.extranet.bb.com.br
+ftp.gmtedi.extranet.hm.bb.com.br
+ftp.gmtedi.hm.bb.com.br
+ftps.gmtedi.bb.com.br
+functions.carteirabb.hm.bb.com.br
+gamepensa.bb.com.br
+garoupinha.dev.io.bb.com.br
+garoupinha.io.bb.com.br
+gatetms.bb.com.br
+gcsks.bb.com.br
+gcsks.hm.bb.com.br
+gemalto-cartoes-ws.bb.com.br
+geomaparural.bb.com.br
+geracao-informes-externo-estatico.aeb.internet.bb.com.br
+gerador-resumos.cse.servicos.bb.com.br
+gerem.intranet.bb.com.br
+gestao.spid.bb.com.br
+gestao.spid.hm.bb.com.br
+gestao.vantagens.bb.com.br
+gestorestadual.bb.com.br
+gestorfederal.bb.com.br
+gmtas2asia.bb.com.br
+gmtas2bb.bb.com.br
+gmtas2bb.hm.bb.com.br
+gmtedi.bb.com.br
+gmtedi.extranet.bb.com.br
+gmtedi.extranet.hm.bb.com.br
+gmtedi.hm.bb.com.br
+governanca.bb.com.br
+governanca2.bb.com.br
+gpa.servicos.bb.com.br
+gtw.dev.io.bb.com.br
+gtw.io.bb.com.br
+hbk.bb.com.br
+hbk.desenv.bb.com.br
+helpcenter.bb.com.br
+hm.io.bb.com.br
+hobb.dev.io.bb.com.br
+hobb.io.bb.com.br
+hotsite-api.wbb.bb.com.br
+hpa0egifts01.hom.bb.com.br
+hxl1mdm00002.dispositivos.bb.com.br
+ibto.bb.com.br
+id.bb.com.br
+idbb.bb.com.br
+idhtm.bb.com.br
+idol.api.web.bb.com.br
+igor.fazap.io.bb.com.br
+im.bb.com.br
+imgs1.bb.com.br
+imobiliario.bb.com.br
+imovel.bb.com.br
+infra.io.bb.com.br
+ingress-wls-aapj.apps.nuvem.bb.com.br
+ingress-wls-outros.apps.nuvem.bb.com.br
+ingress.apps.nuvem.hm.bb.com.br
+ingress.hm-1.nuvem.hm.bb.com.br
+ingress.intersolucoes.svc.nuvem.bb.com.br
+ingress.k8s-canais-prd.nuvem.bb.com.br
+ingress.k8s-homologacao.hm.bb.com.br
+ingress.svc-outros.nuvem.bb.com.br
+insurance.dev.io.bb.com.br
+insurance.io.bb.com.br
+integra-api.dab.bb.com.br
+integra.bb.com.br
+integracao-educa.bb.com.br
+integracao.bb.com.br
+internacional.bb.com.br
+intra.bb.com.br
+intranetusa.worldnet.intrabb.bb.com.br
+investalk.bb.com.br
+investimentos.bb.com.br
+investimentos.desenv.bb.com.br
+investimentos.hm.bb.com.br
+investimentospiloto.bb.com.br
+io.bb.com.br
+ipa.bb.com.br
+ir-pdf-generator.aeb.internet.bb.com.br
+ir.bb.com.br
+itp.homologa.of.bb.com.br
+itp.of.bb.com.br
+japao.fatca.bb.com.br
+jp.fazap.io.bb.com.br
+juridico.bb.com.br
+kernel.dev.io.bb.com.br
+kernel.io.bb.com.br
+kernel.pd.io.bb.com.br
+kodiak-engine.mov.bb.com.br
+kodiak-engine.mov.desenv.bb.com.br
+kodiak-engine.mov.hm.bb.com.br
+lab.io.bb.com.br
+labblite.bb.com.br
+lancamoedas.bb.com.br
+leads.api.web.bb.com.br
+licitacoes-e2.bb.com.br
+licitacoes-e2.piloto.bb.com.br
+licitacoes.bb.com.br
+lis.bbremoto.bb.com.br
+lmc.bb.com.br
+login.bb.com.br
+login.extranet.bb.com.br
+login.hm.bb.com.br
+loginapi.bb.com.br
+loginapi.hm.bb.com.br
+loginbb.bb.com.br
+logincdg.bb.com.br
+logincompe.bb.com.br
+logincorreio.bb.com.br
+loginweb.bb.com.br
+logonpj.bb.com.br
+loja.bb.back.ndp.bb.com.br
+loja.bb.banner.ndp.bb.com.br
+lon.bbremoto.bb.com.br
+lowcode.api.bb.com.br
+lpzsrvapp1.bb.com.br
+lyncdiscover.bb.com.br
+mad.bb.com.br
+madrarfw.us.bb.com.br
+mailer01.bb.com.br
+mailer02.bb.com.br
+mailer1.bb.com.br
+mailer2.bb.com.br
+mapa.rcp.bb.com.br
+matomo.otr.apps.bb.com.br
+mdes-ws-desenv.bb.com.br
+mdes-ws.bb.com.br
+mdmcorreio.bb.com.br
+mdmcorreio.hm.bb.com.br
+mdmcorreioe.bb.com.br
+mdmgateway.bb.com.br
+mdmgateway.hm.bb.com.br
+mdmgatewayint.hm.bb.com.br
+mdmid.bb.com.br
+mdmid.hm.bb.com.br
+mdmservicos.bb.com.br
+mdmservicos.hm.bb.com.br
+medley.nuvem.bb.com.br
+merchandising.bb.com.br
+merge.bb.com.br
+merlin.bb.com.br
+message.dev.io.bb.com.br
+message.io.bb.com.br
+meusite.sharepoint.bb.com.br
+meusuporte.bb.com.br
+miabisrarfw.us.bb.com.br
+miasaccx01p.worldnet.intrabb.bb.com.br
+miasacm01p.worldnet.intrabb.bb.com.br
+misp-elbb.bb.com.br
+misp.bb.com.br
+mob.hm.bb.com.br
+mobi.bb.com.br
+mobi.desenv.bb.com.br
+mobi2.bb.com.br
+mobi2.desenv.bb.com.br
+mobiaai.bb.com.br
+mobiaai.desenv.bb.com.br
+mobiaai.hm.bb.com.br
+mobile-api.bb.com.br
+mobile-portalcredito.bb.com.br
+mobile.api.bb.com.br
+mobile.bb.com.br
+mobile.geomaparural.bb.com.br
+mobile.hm.bb.com.br
+mobilecoban.bb.com.br
+mobilecoban.desenv.bb.com.br
+mobilecoban.hm.bb.com.br
+mobilecoban2.bb.com.br
+mobilepilotopj.bb.com.br
+mobileprojeto.hm.bb.com.br
+mobileteste.hm.bb.com.br
+mobipj.bb.com.br
+mobipj.desenv.bb.com.br
+mobipj.hm.bb.com.br
+mobipj2.bb.com.br
+mobipjprojeto.hm.bb.com.br
+mobipjteste.hm.bb.com.br
+moedas.bb.com.br
+momentosestilo.bb.com.br
+mov-bundle-repo.bb.com.br
+mov-bundle-repo.desenv.bb.com.br
+mov-bundle-repo.hm.bb.com.br
+mov.bb.com.br
+mov.intranet.bb.com.br
+mov.servicos.bb.com.br
+mpag.bb.com.br
+mpeweek.bb.com.br
+mtls.api.bb.com.br
+mtls.api.desenv.bb.com.br
+mtls.api.hm.bb.com.br
+nac.servicos.bb.com.br
+nac1.bb.com.br
+nac10.bb.com.br
+nac11.bb.com.br
+nac12.bb.com.br
+nac13.bb.com.br
+nac14.bb.com.br
+nac15.bb.com.br
+nac16.bb.com.br
+nac2.bb.com.br
+nac3.bb.com.br
+nac4.bb.com.br
+nac5.bb.com.br
+nac6.bb.com.br
+nac7.bb.com.br
+nac8.bb.com.br
+nac9.bb.com.br
+namesmavibe.bb.com.br
+negocio.dev.io.bb.com.br
+negocio.io.bb.com.br
+netbol.bb.com.br
+nia-piloto.cfe.bb.com.br
+nia.bb.com.br
+nia.cfe.hm.bb.com.br
+nuvem.desenv.bb.com.br
+nykpma101.bb.com.br
+o365edge.bb.com.br
+o365hibrido.bb.com.br
+oauth-int.desenv.bb.com.br
+oauth.bb.com.br
+oauth.desenv.bb.com.br
+oauth.hm.bb.com.br
+oauth.sandbox.bb.com.br
+oauth2.desenv.bb.com.br
+obomdobanco.bb.com.br
+oci.bb.com.br
+ocorrenciasccf.bb.com.br
+oferta-sectigo.bb.com.br
+oferta.bb.com.br
+ofertasmpeweek.bb.com.br
+officed.bb.com.br
+oftp.gmtedi.bb.com.br
+openbanking.api.bb.com.br
+openbanking.bb.com.br
+opendata-api.bb.com.br
+opendata.api.bb.com.br
+operacoes.mov.bb.com.br
+operacoes.mov.hm.bb.com.br
+orlpma101.bb.com.br
+orlsaccx01p.worldnet.intrabb.bb.com.br
+orlsacm01p.worldnet.intrabb.bb.com.br
+orlsacm02p.worldnet.intrabb.bb.com.br
+orlsacup01p.worldnet.intrabb.bb.com.br
+orlsaexpc01p.worldnet.intrabb.bb.com.br
+orlsaexpe01p.us.bb.com.br
+orlsaexpe01p.worldnet.intrabb.bb.com.br
+orlsafwext01p.worldnet.intrabb.bb.com.br
+orlsavm01p.worldnet.intrabb.bb.com.br
+orlsawebex01p.worldnet.intrabb.bb.com.br
+orlsawebex02p.worldnet.intrabb.bb.com.br
+osa.bbremoto.bb.com.br
+oss.bb.com.br
+otsti.bb.com.br
+pagaroureceber.bb.com.br
+pagparceiro-v2.bb.com.br
+painel.bb.com.br
+painel.hm.bb.com.br
+paraguay.fatca.bb.com.br
+parceiros-bundle-repo.bb.com.br
+parceiros-bundle-repo.desenv.bb.com.br
+parceiros-bundle-repo.hm.bb.com.br
+parceiros-bundle-repo2.bb.com.br
+pensa.bb.com.br
+pesit.gmtedi.bb.com.br
+pesquisa-api.pux.servicos.bb.com.br
+pesquisa.bb.com.br
+pesquisa.suporte.bb.com.br
+pix-indireto-hm.bb.com.br
+pix-indireto.bb.com.br
+plataforma-gam.bb.com.br
+plataforma-gam.extranet.bb.com.br
+plataforma-gam.hm.bb.com.br
+plataforma.extranet.bb.com.br
+plataformadamarca.bb.com.br
+portal.api.web.bb.com.br
+portal.bb.com.br
+portal.deveurope.bb.com.br
+portal.ingress.k8s-homologacao.hm.bb.com.br
+portalcredito.bb.com.br
+portaldecredito.bb.com.br
+portaldecreditopiloto.bb.com.br
+portaldovisitante.bb.com.br
+portaldsextranet.dsc.bb.com.br
+poupanca.dev.io.bb.com.br
+poupanca.io.bb.com.br
+ppa0egift001.dispositivos.bb.com.br
+pronampe.bb.com.br
+prov.plataforma-gam.bb.com.br
+prov.plataforma-gam.hm.bb.com.br
+pstlogs.bb.com.br
+publicador-pesquisa.cse.intranet.bb.com.br
+publicador.developers.bb.com.br
+pve.bb.com.br
+pxl0cmse0001.bb.com.br
+pxl0cmse0002.bb.com.br
+pxl1mdm00003.dispositivos.bb.com.br
+pxl1mdm00004.dispositivos.bb.com.br
+pxl1mdm00005.dispositivos.bb.com.br
+qrcodepix-assinador-h.bb.com.br
+qrcodepix-assinador.bb.com.br
+qrcodepix-h.bb.com.br
+qrcodepix.bb.com.br
+ra1.bb.com.br
+ra2.bb.com.br
+rcp-vantagens-ws.bb.com.br
+rcp-visa-ofertas.bb.com.br
+redirect.of.bb.com.br
+registro-contratos-detrans.bb.com.br
+rendimento.dev.io.bb.com.br
+rendimento.io.bb.com.br
+renegociacao.bb.com.br
+research.bb.com.br
+revistaestilo.bb.com.br
+ri.bb.com.br
+rppscenso.bb.com.br
+s3.bb.com.br
+s3.cmu.hm.bb.com.br
+s3.cmu.servicos.bb.com.br
+s3.dev.io.bb.com.br
+s3.io.bb.com.br
+s3.servicos.bb.com.br
+s4.hm.bb.com.br
+s4.servicos.bb.com.br
+sanctionfilter-uat.hm.bb.com.br
+sanctionfilter.bb.com.br
+sandbox.bb.com.br
+sandboxapis.deveurope.bb.com.br
+sbcbsb01.bb.com.br
+sbcint.bb.com.br
+sbcint01.bb.com.br
+sbcint02.bb.com.br
+securemail.bb.com.br
+seg.bb.com.br
+seguridade.dev.io.bb.com.br
+seguridade.io.bb.com.br
+sentimento.bb.com.br
+servicemesh.dev.io.bb.com.br
+servicemesh.io.bb.com.br
+services.dipes.intranet.bb.com.br
+servicos.geomaparural.bb.com.br
+seuze.bbcloud.io.bb.com.br
+seuze.desenv.bbcloud.io.bb.com.br
+seuze.desenv.io.bb.com.br
+seuze.dev.io.bb.com.br
+seuze.io.bb.com.br
+sfbaccess01.bb.com.br
+sfbaccess02.bb.com.br
+sfbdialin.bb.com.br
+sfblsweb01.bb.com.br
+sfblsweb02.bb.com.br
+sfbmeet.bb.com.br
+sfbwacweb01.bb.com.br
+sfbwacweb02.bb.com.br
+sfbwebcon01.bb.com.br
+sfbwebcon02.bb.com.br
+sftp.gmtedi.bb.com.br
+sftp.gmtedi.hm.bb.com.br
+sgo.bbremoto.bb.com.br
+sharepoint.bb.com.br
+show.zeneto.api.bb.com.br
+show.zeneto.bb.com.br
+simula-imob-ws.bb.com.br
+sip.bb.com.br
+solbot.bb.com.br
+solbot.hm.bb.com.br
+solbot.sol.hm.bb.com.br
+solicitacao-patrocinio.bb.com.br
+soliciteseucartao.bb.com.br
+space.bb.com.br
+spid.bb.com.br
+srdfmailer01.bb.com.br
+srwwpl01012.worldnet.intrabb.bb.com.br
+staging.dev.io.bb.com.br
+staging.io.bb.com.br
+stat.bb.com.br
+status.bb.com.br
+status.iga.bb.com.br
+superapp.mov.bb.com.br
+superapp.mov.intranet.bb.com.br
+superapp.mov.servicos.bb.com.br
+suporte.bb.com.br
+suporte.vpn.bb.com.br
+survey.bb.com.br
+svworl01vc02.worldnet.intrabb.bb.com.br
+svwwpl01htc0002.worldnet.intrabb.bb.com.br
+svwwpl01htc0003.worldnet.intrabb.bb.com.br
+svwwpl01vc02.worldnet.intrabb.bb.com.br
+teams-bot.nia.hm.bb.com.br
+teamsbot.desenv.bb.com.br
+teamsbot.hm.bb.com.br
+tkn.us.bb.com.br
+tko.bbremoto.bb.com.br
+tmpayments.bb.com.br
+toolchain.dev.io.bb.com.br
+toolchain.io.bb.com.br
+trabalhoremoto.bb.com.br
+trade.bb.com.br
+transaction-edge.nia.hm.bb.com.br
+transicao.bb.com.br
+transicaogov.bb.com.br
+trato.bb.com.br
+traveler.bb.com.br
+traveler.hm.bb.com.br
+uav.bb.com.br
+up.bb.com.br
+us.bb.com.br
+usmeet.bb.com.br
+uswebmeet.bb.com.br
+ux-api.pux.intranet.bb.com.br
+ux.bb.com.br
+validacao.bb.com.br
+validador-documentos.wbb.bb.com.br
+valoracao-rural.bb.com.br
+valordebensrurais.bb.com.br
+vantagens-api.apps.bb.com.br
+vantagens-cadastro-api.rcp.bb.com.br
+vantagens-gateway-api.rcp.bb.com.br
+vantagens-integracao-iib-api.rcp.bb.com.br
+vantagens-seguranca-api.rcp.bb.com.br
+vantagens-ws.bb.com.br
+vantagens.gateway.apw.api.rcp.bb.com.br
+vbv.bb.com.br
+vdictx.bb.com.br
+visa-applepay-ws-desenv.bb.com.br
+visa-token-aprovis-ws-desenv.bb.com.br
+visa-token-aprovis-ws.bb.com.br
+wallet.bb.com.br
+wallet.desenv.bb.com.br
+wallet.hm.bb.com.br
+wallet.piloto.bb.com.br
+wap.bb.com.br
+wap2.bb.com.br
+web.deveurope.bb.com.br
+web.search.api.bb.com.br
+webconf.bb.com.br
+webexusa.bb.com.br
+webxadmin.worldnet.intrabb.bb.com.br
+wifi.bb.com.br
+wifi.us.bb.com.br
+wifi1.bb.com.br
+wifi2.bb.com.br
+wifi3.bb.com.br
+wifi4.bb.com.br
+wifi5.bb.com.br
+wifi6.bb.com.br
+wifi7.bb.com.br
+wifiag.bb.com.br
+wififunci.bb.com.br
+wifigepes.bb.com.br
+wifilabbs.bb.com.br
+worldnet.intrabb.bb.com.br
+worldnetchprod.bb.com.br
+wplsacm01p.worldnet.intrabb.bb.com.br
+wplsacup01p.worldnet.intrabb.bb.com.br
+wplsafwext01p.worldnet.intrabb.bb.com.br
+wplsavm01p.worldnet.intrabb.bb.com.br
+www-com.bb.com.br
+www100.bb.com.br
+www101.bb.com.br
+www11.bb.com.br
+www12.bb.com.br
+www13.bb.com.br
+www14.bb.com.br
+www15.bb.com.br
+www16.bb.com.br
+www17.bb.com.br
+www18.bb.com.br
+www19.bb.com.br
+www2.hm.bb.com.br
+www20.bb.com.br
+www22.bb.com.br
+www24.bb.com.br
+www25.bb.com.br
+www26.bb.com.br
+www27.bb.com.br
+www28.bb.com.br
+www30.bb.com.br
+www31.bb.com.br
+www32.bb.com.br
+www36.bb.com.br
+www36.hm.bb.com.br
+www37.bb.com.br
+www40.bb.com.br
+www41.bb.com.br
+www42.bb.com.br
+www43.bb.com.br
+www45.bb.com.br
+www46.bb.com.br
+www47.bb.com.br
+www47piloto.bb.com.br
+www49.bb.com.br
+www50.bb.com.br
+www51.bb.com.br
+www52.bb.com.br
+www57.bb.com.br
+www58.bb.com.br
+www60.bb.com.br
+www61.bb.com.br
+www63.bb.com.br
+www65.bb.com.br
+www66.bb.com.br
+www70.bb.com.br
+www71.bb.com.br
+www72.bb.com.br
+www73.bb.com.br
+www74.bb.com.br
+www75.bb.com.br
+www8.bb.com.br
+www80.bb.com.br
+www81.bb.com.br
+www82.bb.com.br
+www83.bb.com.br
+www84.bb.com.br
+www85.bb.com.br
+www86.bb.com.br
+www87.bb.com.br
+www92.bb.com.br
+www93.bb.com.br
+www94.bb.com.br
+www95.bb.com.br
+www96.bb.com.br
+www97.bb.com.br
+www98.bb.com.br
+www99.bb.com.br
+xan.bbremoto.bb.com.br
+ze.fazap.io.bb.com.br
